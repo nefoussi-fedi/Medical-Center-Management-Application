@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Flex 5\\source\\repos\\frame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formsecretaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formsecretaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formsecretaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formsecretaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formsecretaire.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formsecretaire.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formveterinaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formveterinaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|c:\\users\\flex 5\\source\\repos\\frame\\frame\\formveterinaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C34B2EA5-87AC-4EE7-B94B-87CAD935AC18}|frame\\frame.csproj|solutionrelative:frame\\formveterinaire.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\Login.cs",
+              "RelativeDocumentMoniker": "frame\\Login.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\Login.cs",
+              "RelativeToolTip": "frame\\Login.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:18:18.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\Login.cs",
+              "RelativeDocumentMoniker": "frame\\Login.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\Login.cs [Design]",
+              "RelativeToolTip": "frame\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:18:14.352Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormAdmin.cs",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "frame\\FormAdmin.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormAdmin.cs",
+              "RelativeToolTip": "frame\\FormAdmin.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAqwCgBAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:02:09.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormAdmin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "frame\\FormAdmin.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormAdmin.cs [Design]",
+              "RelativeToolTip": "frame\\FormAdmin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T13:00:37.224Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormSecretaire.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormSecretaire.Designer.cs",
+              "RelativeDocumentMoniker": "frame\\FormSecretaire.Designer.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormSecretaire.Designer.cs",
+              "RelativeToolTip": "frame\\FormSecretaire.Designer.cs",
+              "ViewState": "AgIAAMsDAAAAAAAAAAAAAOQDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:34:24.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormSecretaire.cs",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormSecretaire.cs",
+              "RelativeDocumentMoniker": "frame\\FormSecretaire.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormSecretaire.cs",
+              "RelativeToolTip": "frame\\FormSecretaire.cs",
+              "ViewState": "AgIAAIcBAAAAAAAAAAAMwJ8BAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:28:04.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormSecretaire.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormSecretaire.cs",
+              "RelativeDocumentMoniker": "frame\\FormSecretaire.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormSecretaire.cs [Design]",
+              "RelativeToolTip": "frame\\FormSecretaire.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:27:38.873Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormVeterinaire.cs",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormVeterinaire.cs",
+              "RelativeDocumentMoniker": "frame\\FormVeterinaire.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormVeterinaire.cs",
+              "RelativeToolTip": "frame\\FormVeterinaire.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAewJcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:05:35.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormVeterinaire.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormVeterinaire.cs",
+              "RelativeDocumentMoniker": "frame\\FormVeterinaire.cs",
+              "ToolTip": "C:\\Users\\Flex 5\\source\\repos\\frame\\frame\\FormVeterinaire.cs [Design]",
+              "RelativeToolTip": "frame\\FormVeterinaire.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T12:05:14.94Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
